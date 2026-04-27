@@ -5,7 +5,7 @@ SLASH_HERMES4 = '/crossfaction'
 SLASH_HERMES5 = '/cf'
 SlashCmdList["HERMES"] = function(msg)
 	sayToOtherFaction(msg, "SAY")
-end
+end1
 
 SLASH_YHERMES1 = '/ycommon'
 SLASH_YHERMES2 = '/yorcish'
